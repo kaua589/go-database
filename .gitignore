@@ -1,0 +1,23 @@
+# Compiled binaries
+*.exe
+*.out
+*.test
+*.dll
+*.so
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs
+*.log
